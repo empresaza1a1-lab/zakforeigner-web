@@ -1,4 +1,4 @@
-export const SITE_URL = 'https://zakforeigner.com.br';
+export const SITE_URL = 'https://zakforeigner.graziaenoble.com.br';
 export const GA_ID = 'G-8WND38TKSN';
 export const CONTACT_ENDPOINT =
   'https://nfu0ijwp2f.execute-api.us-east-2.amazonaws.com/contact';
