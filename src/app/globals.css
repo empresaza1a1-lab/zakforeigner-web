@@ -84,3 +84,16 @@ select.paper-input option { background: var(--color-steel-2); color: var(--color
 .faq-item[open] summary .chev { transform: rotate(180deg); color: var(--color-amber); }
 .faq-item[open] summary { border-bottom: 1px solid var(--color-line); }
 .faq-answer { padding: 1.15rem 1.4rem; color: var(--color-dim); font-size: .9rem; line-height: 1.65; }
+
+.manifest-card { background: linear-gradient(180deg, #161D28, #10151E); border: 1px solid var(--color-line-strong); border-radius: 14px; box-shadow: 0 30px 80px -20px rgba(0,0,0,0.6); }
+.manifest-head { border-bottom: 1px dashed var(--color-line-strong); }
+.container-code { font-family: var(--font-mono); font-weight: 700; letter-spacing: .06em; }
+.digit-box { display: inline-flex; align-items: center; justify-content: center; min-width: 1.6ch; border-bottom: 2px solid var(--color-line-strong); padding: 0 .05em; }
+.digit-box.check { color: var(--color-amber); border-color: var(--color-amber); }
+.status-pill { font-family: var(--font-mono); font-size: .72rem; letter-spacing: .08em; }
+.blink { animation: blink 1s steps(2, start) infinite; }
+@keyframes blink { to { opacity: 0; } }
+@keyframes rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+.rise { animation: rise .7s cubic-bezier(.16,1,.3,1) both; }
+@keyframes floaty { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+.floaty { animation: floaty 7s ease-in-out infinite; }
