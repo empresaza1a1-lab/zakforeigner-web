@@ -49,8 +49,18 @@ export default async function HomePage({ params }: Props) {
               </div>
               <Stats />
             </div>
-            <div className="rise floaty" style={{ animationDelay: '.15s' }}>
-              <HeroIntake />
+            <div className="flex flex-col w-full max-w-md mx-auto">
+              <div className="hidden lg:flex justify-end pr-6 mb-3 relative z-0 pointer-events-none select-none" aria-hidden="true">
+                <div className="balloon-rise">
+                  <div className="balloon-float">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src="/logo-balloon.webp" alt="" width={154} height={200} draggable={false} className="h-[200px] w-auto" />
+                  </div>
+                </div>
+              </div>
+              <div className="rise floaty relative z-10" style={{ animationDelay: '.15s' }}>
+                <HeroIntake />
+              </div>
             </div>
           </div>
         </div>
