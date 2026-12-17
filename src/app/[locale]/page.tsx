@@ -2,12 +2,15 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 import {
   ArrowDown, ArrowRight, BellRing, Boxes, Calendar, FileSignature, FileText, Files, GitBranch,
   History, Layers, Lock, Receipt, ShieldCheck, Table, UserCheck, PenLine,
+  BadgeCheck, FileSpreadsheet, FileDown,
 } from 'lucide-react';
 import { Link } from '@/i18n/navigation';
 import { pageMetadata } from '@/lib/seo';
 import Stats from '@/components/Stats';
 import AppWindow from '@/components/AppWindow';
 import TraceRoute from '@/components/TraceRoute';
+import Showcase from '@/components/Showcase';
+import { BROCHURE_URL } from '@/lib/site';
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -22,6 +25,7 @@ const MODULES = [
   { n: 1, id: 'declaraciones', icon: FileText, tint: 'bg-sky/10 text-sky', cls: 'md:col-span-2', big: true },
   { n: 2, id: 'documentacion', icon: Files, tint: 'bg-rust/10 text-rust', cls: '' },
   { n: 3, id: 'invoice', icon: Receipt, tint: 'bg-sun/20 text-amber', cls: '' },
+  { n: 13, id: 'certificados-origen', icon: BadgeCheck, tint: 'bg-sky/10 text-sky', cls: 'md:col-span-2', big: true },
   { n: 4, id: 'bom', icon: Layers, tint: 'bg-leaf/10 text-leaf', cls: 'md:col-span-2', accent: true },
   { n: 5, id: 'trazabilidad', icon: GitBranch, tint: 'bg-sky/10 text-sky', cls: '' },
   { n: 6, id: 'estados-cuenta', icon: Table, tint: 'bg-rust/10 text-rust', cls: '' },
@@ -31,6 +35,7 @@ const MODULES = [
   { n: 10, id: 'control-humano', icon: UserCheck, tint: 'bg-rust/10 text-rust', cls: '' },
   { n: 11, id: 'auditoria', icon: History, tint: 'bg-sun/20 text-amber', cls: '' },
   { n: 12, id: 'tecnologia', icon: ShieldCheck, tint: 'bg-leaf/10 text-leaf', cls: 'md:col-span-2' },
+  { n: 14, id: 'reportes-hojas', icon: FileSpreadsheet, tint: 'bg-sun/20 text-amber', cls: 'md:col-span-2', accent: true },
 ] as const;
 
 export default async function HomePage({ params }: Props) {
@@ -177,6 +182,19 @@ export default async function HomePage({ params }: Props) {
         </div>
       </section>
 
+      {/* ───────── CAPTURAS DE LA APP ───────── */}
+      <section id="capturas" className="py-24 relative">
+        <div className="container mx-auto px-6">
+          <div className="max-w-3xl mx-auto text-center mb-10">
+            <div className="rainbow-line w-20 mb-6 mx-auto" />
+            <div className="eyebrow text-faint mb-3">{t('showLabel')}</div>
+            <h2 className="font-display text-3xl md:text-4xl font-extrabold text-paper tracking-tight leading-tight mb-4">{t('showTitle')}</h2>
+            <p className="text-dim leading-relaxed">{t('showDesc')}</p>
+          </div>
+          <Showcase />
+        </div>
+      </section>
+
       {/* ───────── FILOSOFÍA (vidrio) ───────── */}
       <section className="py-24 relative overflow-hidden">
         <div className="absolute top-10 left-[8%] w-[380px] h-[380px] rounded-full bg-rust-2/20 blur-[100px]" />
@@ -189,6 +207,22 @@ export default async function HomePage({ params }: Props) {
             <Link href="/about" className="inline-flex items-center gap-2 text-sm font-semibold text-rust hover:gap-3 transition-all">
               {nav('about')} <ArrowRight size={16} />
             </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* ───────── BROCHURE ───────── */}
+      <section id="brochure" className="pt-4 pb-16 relative">
+        <div className="container mx-auto px-6">
+          <div className="panel rounded-3xl max-w-5xl mx-auto px-8 py-10 md:px-12 flex flex-col md:flex-row items-center gap-6 md:gap-10 text-center md:text-left">
+            <span className="bento-icon bg-rust/10 text-rust !w-14 !h-14 shrink-0"><FileDown size={26} /></span>
+            <div className="flex-1">
+              <h2 className="font-display text-2xl font-extrabold text-paper tracking-tight mb-2">{t('brochureTitle')}</h2>
+              <p className="text-dim leading-relaxed">{t('brochureDesc')}</p>
+            </div>
+            <a href={BROCHURE_URL} download className="btn-rust px-7 py-3.5 rounded-xl text-sm font-semibold text-white flex items-center justify-center gap-2 shrink-0">
+              <FileDown size={16} /><span>{t('brochureBtn')}</span>
+            </a>
           </div>
         </div>
       </section>

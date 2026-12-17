@@ -1,5 +1,5 @@
 import { getTranslations, setRequestLocale } from 'next-intl/server';
-import { BellRing, Boxes, FileSignature, FileText, Files, GitBranch, History, Layers, LifeBuoy, Receipt, ShieldCheck, Table, UserCheck } from 'lucide-react';
+import { BadgeCheck, FileSpreadsheet, BellRing, Boxes, FileSignature, FileText, Files, GitBranch, History, Layers, LifeBuoy, Receipt, ShieldCheck, Table, UserCheck } from 'lucide-react';
 import { Link } from '@/i18n/navigation';
 import { pageMetadata } from '@/lib/seo';
 
@@ -24,6 +24,8 @@ const MODULES = [
   { n: 10, icon: UserCheck, color: 'text-amber', href: '/#control-humano' },
   { n: 11, icon: History, color: 'text-ledger', href: '/#auditoria' },
   { n: 12, icon: ShieldCheck, color: 'text-rust-2', href: '/#tecnologia' },
+  { n: 13, icon: BadgeCheck, color: 'text-ledger', href: '/#certificados-origen' },
+  { n: 14, icon: FileSpreadsheet, color: 'text-amber', href: '/#reportes-hojas' },
 ] as const;
 
 export default async function DocsPage({ params }: Props) {

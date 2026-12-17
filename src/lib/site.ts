@@ -9,4 +9,6 @@ export const LOGO_ICON: string | null = '/logo-icon.png';
 export const OG_IMAGE = '/og-image.png';
 // Captura real de la app para la ventana del hero (ej. '/app-dashboard.png', colócala en /public).
 // Si es null se muestra una ventana de macOS estilizada, sin datos.
-export const APP_SCREENSHOT: string | null = null;
+export const APP_SCREENSHOT: string | null = '/app-duca.webp';
+// Brochure descargable. Sube el PDF a /public con este nombre exacto.
+export const BROCHURE_URL = '/brochure-zakforeigner.pdf';

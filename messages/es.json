@@ -9,7 +9,7 @@
     "supportTitle": "Soporte | ZakForeigner",
     "supportDescription": "Canales de soporte y preguntas frecuentes sobre ZakForeigner, el ERP especializado en comercio exterior para Admisión Temporal y Perfeccionamiento Activo.",
     "aboutTitle": "Quiénes Somos | ZakForeigner",
-    "aboutDescription": "ZakForeigner: filosofía de control humano sobre la automatización, parte del ecosistema Zak, desarrollado en Brasil."
+    "aboutDescription": "ZakForeigner: filosofía de control humano sobre la automatización, parte del ecosistema Zak."
   },
   "Nav": {
     "platform": "Plataforma",
@@ -18,10 +18,10 @@
     "docs": "Documentación",
     "support": "Soporte",
     "about": "Nosotros",
-    "demo": "Solicitar demo"
+    "demo": "Solicitar Demostración"
   },
   "Footer": {
-    "description": "ERP especializado en comercio exterior para empresas que operan bajo Admisión Temporal y Perfeccionamiento Activo. Gestión de declaraciones, documentación comercial, mercancías, descargos, saldos, trazabilidad y reportes operativos y gubernamentales. Desarrollado en Brasil.",
+    "description": "ERP especializado en comercio exterior para empresas que operan bajo Admisión Temporal y Perfeccionamiento Activo. Gestión de declaraciones, documentación comercial, mercancías, descargos, saldos, trazabilidad y reportes operativos y gubernamentales.",
     "product": "Producto",
     "features": "Plataforma",
     "technology": "Tecnología",
@@ -48,7 +48,7 @@
     "step3": "Reciba una demostración adaptada a su operación",
     "stamp": "RESPUESTA EN 24H",
     "channels": "Responde a tu correo, teléfono, WhatsApp o iMessage — como prefieras.",
-    "origin": "Desarrollado en Brasil, parte del ecosistema Zak.",
+    "origin": "Un producto del ecosistema Zak.",
     "supportLink": "¿Ya es cliente? Visite Soporte",
     "name": "NOMBRE",
     "namePh": "Tu nombre",
@@ -71,7 +71,7 @@
     "size4": "Más de 200 DUA activas",
     "message": "MENSAJE",
     "messagePh": "Cuéntanos sobre tu operación...",
-    "submit": "Solicitar una demostración",
+    "submit": "Solicitar Demostración",
     "sending": "Enviando…",
     "sent": "Enviado — te contactaremos pronto ✓",
     "error": "No se pudo enviar. Intenta de nuevo."
@@ -107,7 +107,11 @@
     "m12d": "Aplicación nativa de macOS, infraestructura cloud y controles de seguridad.",
     "nfTitle": "¿No encuentra lo que busca?",
     "nfDesc": "El equipo de soporte responde dudas puntuales sobre cualquier módulo en un plazo máximo de 24 horas.",
-    "nfCta": "Ir a Soporte"
+    "nfCta": "Ir a Soporte",
+    "m13t": "Gestión de Certificados de Origen",
+    "m13d": "Registro y control de certificados de origen: entidad emisora, comprador, material y cadena de origen, con portafolio por estado (vigente, agotado, vencido), estado de cuenta y registro de descargos.",
+    "m14t": "Reportes en Hojas Electrónicas",
+    "m14d": "Reportes detallados en hojas electrónicas para el análisis de declaraciones aduaneras, commercial invoices, certificados de origen y más."
   },
   "Support": {
     "label": "SOPORTE",
@@ -155,15 +159,12 @@
     "phiClosing": "La automatización reduce trabajo operativo. La responsabilidad permanece en manos de la persona autorizada.",
     "ecoLabel": "ECOSISTEMA ZAK",
     "ecoTitle": "Cinco productos. Un mismo estándar de calidad.",
-    "ecoDesc": "ZakForeigner forma parte de una suite empresarial más amplia. Los cinco productos comparten arquitectura, disciplina de ingeniería y el mismo estándar de calidad brasileño.",
+    "ecoDesc": "ZakForeigner forma parte de una suite empresarial más amplia. Los cinco productos comparten arquitectura, disciplina de ingeniería y el mismo estándar de calidad.",
     "eco1": "ERP de comercio exterior — DUA, BL/AWB/CMR, BOM y reportes gubernamentales",
     "eco2": "Gestión de nóminas",
     "eco3": "Cifrado de datos y seguridad documental, incluida la nube",
     "eco4": "Auditoría de información y registros de Zak Foreigner",
     "eco5": "Integra y sincroniza las 5 aplicaciones entre sí",
-    "brTitle1": "Hecho en Brasil.",
-    "brTitle2": "Probado contra uno de los sistemas fiscales más exigentes del mundo.",
-    "brDesc": "SPED, NF-e y capas fiscales federales, estatales y municipales: la complejidad tributaria brasileña exige una precisión que pocos mercados demandan. Esa misma disciplina de ingeniería sostiene hoy la operación de comercio exterior de tu empresa.",
     "teamLabel": "NUESTRO EQUIPO",
     "teamTitle": "Preferimos contar esta parte en una conversación.",
     "teamDesc": "Escríbanos y con gusto le contamos quiénes construimos ZakForeigner, desde dónde operamos y qué experiencia respalda cada módulo de la plataforma.",
@@ -177,7 +178,7 @@
     "desc1": "La plataforma integra en un mismo entorno la gestión de declaraciones aduaneras, documentación comercial, mercancías, estructuras de transformación, descargos, saldos, trazabilidad y generación de reportes operativos y gubernamentales.",
     "desc2": "Su arquitectura está orientada a mantener la correspondencia entre la información documental, los movimientos de mercancías y las operaciones de exportación, proporcionando una base de datos coherente para el seguimiento de las obligaciones derivadas del régimen.",
     "highlight": "El sistema automatiza cálculos, validaciones, relaciones y procesamiento de información; las operaciones que requieren intervención o aprobación permanecen bajo control del usuario responsable.",
-    "demoBtn": "Solicitar una demostración",
+    "demoBtn": "Solicitar Demostración",
     "featuresBtn": "Explorar la plataforma",
     "statTime": "menos tiempo",
     "statResponse": "gen. de DUA",
@@ -211,6 +212,18 @@
     "chain6": "Descargos",
     "chain7": "Saldos",
     "chain8": "Reportes",
-    "posClosing": "Una misma estructura de información."
+    "posClosing": "Una misma estructura de información.",
+    "showLabel": "La aplicación",
+    "showTitle": "Así se ve ZakForeigner por dentro",
+    "showDesc": "Capturas reales de la aplicación: declaraciones aduaneras, guías aéreas y certificados de origen.",
+    "tabDuca": "Declaración (DUCA)",
+    "tabAwb": "Guía aérea (AWB)",
+    "tabOrigin": "Certificados de origen",
+    "capDuca": "Declaración de Importación: secciones, régimen y documento de embarque.",
+    "capAwb": "Air Waybill: número IATA, datos de la operación y agente del expedidor.",
+    "capOrigin": "Portafolio de certificados de origen con filtros por estado.",
+    "brochureTitle": "Descargue el brochure de ZakForeigner",
+    "brochureDesc": "Conozca la plataforma, sus módulos y su alcance en un documento PDF.",
+    "brochureBtn": "Descargar brochure"
   }
 }

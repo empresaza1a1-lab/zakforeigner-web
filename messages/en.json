@@ -9,7 +9,7 @@
     "supportTitle": "Support | ZakForeigner",
     "supportDescription": "Support channels and frequently asked questions about ZakForeigner, the foreign trade ERP for Temporary Admission and Inward Processing.",
     "aboutTitle": "About Us | ZakForeigner",
-    "aboutDescription": "ZakForeigner: a philosophy of human control over automation, part of the Zak ecosystem, developed in Brazil."
+    "aboutDescription": "ZakForeigner: a philosophy of human control over automation, part of the Zak ecosystem."
   },
   "Nav": {
     "platform": "Platform",
@@ -18,10 +18,10 @@
     "docs": "Documentation",
     "support": "Support",
     "about": "About us",
-    "demo": "Request demo"
+    "demo": "Request a Demo"
   },
   "Footer": {
-    "description": "ERP specialized in foreign trade for companies operating under Temporary Admission and Inward Processing. Management of declarations, trade documents, goods, discharges, balances, traceability, and operational and government reports. Developed in Brazil.",
+    "description": "ERP specialized in foreign trade for companies operating under Temporary Admission and Inward Processing. Management of declarations, trade documents, goods, discharges, balances, traceability, and operational and government reports.",
     "product": "Product",
     "features": "Platform",
     "technology": "Technology",
@@ -48,7 +48,7 @@
     "step3": "Receive a demo tailored to your operation",
     "stamp": "REPLY IN 24H",
     "channels": "We reply by email, phone, WhatsApp or iMessage — whichever you prefer.",
-    "origin": "Developed in Brazil, part of the Zak ecosystem.",
+    "origin": "A product of the Zak ecosystem.",
     "supportLink": "Already a customer? Visit Support",
     "name": "NAME",
     "namePh": "Your name",
@@ -107,7 +107,11 @@
     "m12d": "Native macOS application, cloud infrastructure and security controls.",
     "nfTitle": "Can't find what you're looking for?",
     "nfDesc": "The support team answers specific questions about any module within 24 hours.",
-    "nfCta": "Go to Support"
+    "nfCta": "Go to Support",
+    "m13t": "Certificate of Origin Management",
+    "m13d": "Registration and control of certificates of origin: issuing entity, buyer, material and chain of origin, with a portfolio by status (active, depleted, expired), account statement and drawdown records.",
+    "m14t": "Spreadsheet Reports",
+    "m14d": "Detailed spreadsheet reports to analyze customs declarations, commercial invoices, certificates of origin and more."
   },
   "Support": {
     "label": "SUPPORT",
@@ -155,15 +159,12 @@
     "phiClosing": "Automation reduces operational work. Responsibility stays in the hands of the authorized person.",
     "ecoLabel": "ZAK ECOSYSTEM",
     "ecoTitle": "Five products. One quality standard.",
-    "ecoDesc": "ZakForeigner is part of a broader enterprise suite. The five products share architecture, engineering discipline and the same Brazilian quality standard.",
+    "ecoDesc": "ZakForeigner is part of a broader enterprise suite. The five products share architecture, engineering discipline and the same quality standard.",
     "eco1": "Foreign trade ERP — DUA, BL/AWB/CMR, BOM and government reports",
     "eco2": "Payroll management",
     "eco3": "Data encryption and document security, including the cloud",
     "eco4": "Audit of information and records of Zak Foreigner",
     "eco5": "Integrates and syncs the 5 applications with each other",
-    "brTitle1": "Made in Brazil.",
-    "brTitle2": "Tested against one of the most demanding tax systems in the world.",
-    "brDesc": "SPED, NF-e and federal, state and municipal tax layers: Brazilian tax complexity demands a precision few markets require. That same engineering discipline now supports your company's foreign trade operation.",
     "teamLabel": "OUR TEAM",
     "teamTitle": "We prefer to tell this part in a conversation.",
     "teamDesc": "Write to us and we'll gladly tell you who builds ZakForeigner, where we operate and what experience backs each module of the platform.",
@@ -177,7 +178,7 @@
     "desc1": "The platform brings together in one environment the management of customs declarations, trade documents, goods, transformation structures, discharges, balances, traceability and the generation of operational and government reports.",
     "desc2": "Its architecture is designed to keep documentary information, goods movements and export operations in step, providing a coherent database for tracking the obligations arising from the regime.",
     "highlight": "The system automates calculations, validations, relations and data processing; operations that require intervention or approval remain under the control of the responsible user.",
-    "demoBtn": "Request a demo",
+    "demoBtn": "Request a Demo",
     "featuresBtn": "Explore the platform",
     "statTime": "less time",
     "statResponse": "DUA generation",
@@ -211,6 +212,18 @@
     "chain6": "Discharges",
     "chain7": "Balances",
     "chain8": "Reports",
-    "posClosing": "One single information structure."
+    "posClosing": "One single information structure.",
+    "showLabel": "The application",
+    "showTitle": "See ZakForeigner from the inside",
+    "showDesc": "Real screenshots of the application: customs declarations, air waybills and certificates of origin.",
+    "tabDuca": "Declaration (DUCA)",
+    "tabAwb": "Air waybill (AWB)",
+    "tabOrigin": "Certificates of origin",
+    "capDuca": "Import Declaration: sections, customs regime and shipping document.",
+    "capAwb": "Air Waybill: IATA number, operation details and shipper’s agent.",
+    "capOrigin": "Certificate of origin portfolio with status filters.",
+    "brochureTitle": "Download the ZakForeigner brochure",
+    "brochureDesc": "Learn about the platform, its modules and scope in a PDF document.",
+    "brochureBtn": "Download brochure"
   }
 }

@@ -9,7 +9,7 @@
     "supportTitle": "Suporte | ZakForeigner",
     "supportDescription": "Canais de suporte e perguntas frequentes sobre o ZakForeigner, o ERP especializado em comércio exterior para Admissão Temporária e Aperfeiçoamento Ativo.",
     "aboutTitle": "Sobre nós | ZakForeigner",
-    "aboutDescription": "ZakForeigner: filosofia de controle humano sobre a automação, parte do ecossistema Zak, desenvolvido no Brasil."
+    "aboutDescription": "ZakForeigner: filosofia de controle humano sobre a automação, parte do ecossistema Zak."
   },
   "Nav": {
     "platform": "Plataforma",
@@ -18,10 +18,10 @@
     "docs": "Documentação",
     "support": "Suporte",
     "about": "Sobre nós",
-    "demo": "Solicitar demo"
+    "demo": "Solicitar Demonstração"
   },
   "Footer": {
-    "description": "ERP especializado em comércio exterior para empresas que operam sob Admissão Temporária e Aperfeiçoamento Ativo. Gestão de declarações, documentação comercial, mercadorias, baixas, saldos, rastreabilidade e relatórios operacionais e governamentais. Desenvolvido no Brasil.",
+    "description": "ERP especializado em comércio exterior para empresas que operam sob Admissão Temporária e Aperfeiçoamento Ativo. Gestão de declarações, documentação comercial, mercadorias, baixas, saldos, rastreabilidade e relatórios operacionais e governamentais.",
     "product": "Produto",
     "features": "Plataforma",
     "technology": "Tecnologia",
@@ -48,7 +48,7 @@
     "step3": "Receba uma demonstração adaptada à sua operação",
     "stamp": "RESPOSTA EM 24H",
     "channels": "Respondemos por e-mail, telefone, WhatsApp ou iMessage — como preferir.",
-    "origin": "Desenvolvido no Brasil, parte do ecossistema Zak.",
+    "origin": "Um produto do ecossistema Zak.",
     "supportLink": "Já é cliente? Acesse o Suporte",
     "name": "NOME",
     "namePh": "Seu nome",
@@ -107,7 +107,11 @@
     "m12d": "Aplicativo nativo para macOS, infraestrutura em nuvem e controles de segurança.",
     "nfTitle": "Não encontrou o que procurava?",
     "nfDesc": "A equipe de suporte esclarece dúvidas pontuais sobre qualquer módulo em até 24 horas.",
-    "nfCta": "Ir para o Suporte"
+    "nfCta": "Ir para o Suporte",
+    "m13t": "Gestão de Certificados de Origem",
+    "m13d": "Registro e controle de certificados de origem: entidade emissora, comprador, material e cadeia de origem, com portfólio por status (vigente, esgotado, vencido), extrato de conta e registro de baixas.",
+    "m14t": "Relatórios em Planilhas",
+    "m14d": "Relatórios detalhados em planilhas para a análise de declarações aduaneiras, commercial invoices, certificados de origem e mais."
   },
   "Support": {
     "label": "SUPORTE",
@@ -155,15 +159,12 @@
     "phiClosing": "A automação reduz o trabalho operacional. A responsabilidade permanece nas mãos da pessoa autorizada.",
     "ecoLabel": "ECOSSISTEMA ZAK",
     "ecoTitle": "Cinco produtos. Um mesmo padrão de qualidade.",
-    "ecoDesc": "O ZakForeigner faz parte de uma suíte empresarial mais ampla. Os cinco produtos compartilham arquitetura, disciplina de engenharia e o mesmo padrão de qualidade brasileiro.",
+    "ecoDesc": "O ZakForeigner faz parte de uma suíte empresarial mais ampla. Os cinco produtos compartilham arquitetura, disciplina de engenharia e o mesmo padrão de qualidade.",
     "eco1": "ERP de comércio exterior — DUA, BL/AWB/CMR, BOM e relatórios governamentais",
     "eco2": "Gestão de folha de pagamento",
     "eco3": "Criptografia de dados e segurança documental, inclusive na nuvem",
     "eco4": "Auditoria de informações e registros do Zak Foreigner",
     "eco5": "Integra e sincroniza as 5 aplicações entre si",
-    "brTitle1": "Feito no Brasil.",
-    "brTitle2": "Testado contra um dos sistemas fiscais mais exigentes do mundo.",
-    "brDesc": "SPED, NF-e e camadas fiscais federais, estaduais e municipais: a complexidade tributária brasileira exige uma precisão que poucos mercados demandam. Essa mesma disciplina de engenharia sustenta hoje a operação de comércio exterior da sua empresa.",
     "teamLabel": "NOSSA EQUIPE",
     "teamTitle": "Preferimos contar esta parte em uma conversa.",
     "teamDesc": "Escreva para nós e teremos prazer em contar quem constrói o ZakForeigner, de onde operamos e que experiência sustenta cada módulo da plataforma.",
@@ -177,7 +178,7 @@
     "desc1": "A plataforma integra em um único ambiente a gestão de declarações aduaneiras, documentação comercial, mercadorias, estruturas de transformação, baixas, saldos, rastreabilidade e a geração de relatórios operacionais e governamentais.",
     "desc2": "Sua arquitetura busca manter a correspondência entre as informações documentais, as movimentações de mercadorias e as operações de exportação, oferecendo uma base de dados coerente para o acompanhamento das obrigações decorrentes do regime.",
     "highlight": "O sistema automatiza cálculos, validações, relações e processamento de informações; as operações que exigem intervenção ou aprovação permanecem sob o controle do usuário responsável.",
-    "demoBtn": "Solicitar uma demonstração",
+    "demoBtn": "Solicitar Demonstração",
     "featuresBtn": "Explorar a plataforma",
     "statTime": "menos tempo",
     "statResponse": "geração de DUA",
@@ -211,6 +212,18 @@
     "chain6": "Baixas",
     "chain7": "Saldos",
     "chain8": "Relatórios",
-    "posClosing": "Uma mesma estrutura de informação."
+    "posClosing": "Uma mesma estrutura de informação.",
+    "showLabel": "O aplicativo",
+    "showTitle": "Veja o ZakForeigner por dentro",
+    "showDesc": "Capturas reais do aplicativo: declarações aduaneiras, conhecimentos aéreos e certificados de origem.",
+    "tabDuca": "Declaração (DUCA)",
+    "tabAwb": "Conhecimento aéreo (AWB)",
+    "tabOrigin": "Certificados de origem",
+    "capDuca": "Declaração de Importação: seções, regime e documento de embarque.",
+    "capAwb": "Air Waybill: número IATA, dados da operação e agente do expedidor.",
+    "capOrigin": "Portfólio de certificados de origem com filtros por status.",
+    "brochureTitle": "Baixe o brochure do ZakForeigner",
+    "brochureDesc": "Conheça a plataforma, seus módulos e seu alcance em um documento PDF.",
+    "brochureBtn": "Baixar brochure"
   }
 }

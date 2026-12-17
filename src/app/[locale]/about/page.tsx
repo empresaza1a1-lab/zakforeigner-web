@@ -76,16 +76,6 @@ export default async function AboutPage({ params }: Props) {
         </div>
       </section>
 
-      <section className="pb-24 border-t border-line pt-20 relative z-10">
-        <div className="container mx-auto px-6 max-w-3xl text-center">
-          <div className="stamp inline-block text-xs px-4 py-2 mb-6">CERTIFICADO DE ORIGEM · BRASIL</div>
-          <h2 className="font-display text-3xl font-semibold text-paper tracking-tight mb-6 leading-tight">
-            {t('brTitle1')} <span className="text-rust-2">{t('brTitle2')}</span>
-          </h2>
-          <p className="text-dim leading-relaxed">{t('brDesc')}</p>
-        </div>
-      </section>
-
       <section className="pb-28 border-t border-line pt-20 relative z-10">
         <div className="container mx-auto px-6">
           <div className="panel rounded-2xl p-10 max-w-2xl mx-auto text-center">

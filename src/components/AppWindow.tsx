@@ -13,12 +13,14 @@ export default function AppWindow() {
 
   return (
     <div className="app-window glass" aria-hidden="true">
-      <div className="app-titlebar">
-        <span className="traffic" style={{ background: '#FF5F57' }} />
-        <span className="traffic" style={{ background: '#FEBC2E' }} />
-        <span className="traffic" style={{ background: '#28C840' }} />
-        <span className="mx-auto font-display text-[.72rem] font-semibold text-dim pr-10">ZakForeigner</span>
-      </div>
+      {!APP_SCREENSHOT && (
+        <div className="app-titlebar">
+          <span className="traffic" style={{ background: '#FF5F57' }} />
+          <span className="traffic" style={{ background: '#FEBC2E' }} />
+          <span className="traffic" style={{ background: '#28C840' }} />
+          <span className="mx-auto font-display text-[.72rem] font-semibold text-dim pr-10">ZakForeigner</span>
+        </div>
+      )}
 
       {APP_SCREENSHOT ? (
         // eslint-disable-next-line @next/next/no-img-element
