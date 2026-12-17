@@ -4,10 +4,11 @@ import Logo from './Logo';
 
 export default function Footer() {
   const t = useTranslations('Footer');
-  const item = 'hover:text-amber transition';
+  const item = 'hover:text-rust transition';
   return (
-    <footer className="py-14 border-t border-line relative z-10">
+    <footer className="py-14 border-t border-line relative z-10 bg-white/60 backdrop-blur-sm">
       <div className="container mx-auto px-6">
+        <div className="rainbow-line mb-12 max-w-[120px]" />
         <div className="grid md:grid-cols-4 gap-12 mb-10">
           <div>
             <div className="mb-4"><Logo /></div>

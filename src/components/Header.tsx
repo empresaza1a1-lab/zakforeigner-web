@@ -30,10 +30,7 @@ export default function Header() {
   }, []);
 
   return (
-    <header
-      className="fixed w-full z-50 backdrop-blur-xl border-b border-line transition-all"
-      style={{ background: scrolled ? 'rgba(10,14,20,0.92)' : 'rgba(10,14,20,0.75)' }}
-    >
+    <header className={`site-header fixed w-full z-50 ${scrolled ? 'is-scrolled' : ''} ${menuOpen ? 'is-open' : ''}`}>
       <nav className="container mx-auto px-6 py-4 flex justify-between items-center">
         <Link href="/" aria-label="ZakForeigner"><Logo /></Link>
         <div className="hidden md:flex gap-7 text-sm font-medium items-center text-dim">
@@ -45,7 +42,7 @@ export default function Header() {
         </div>
         <div className="flex items-center gap-3">
           <LanguageSwitcher />
-          <Link href="/contact" className="btn-rust hidden sm:inline-block px-5 py-2 rounded-md text-sm font-semibold text-white">
+          <Link href="/contact" className="btn-rust hidden sm:inline-block px-5 py-2 rounded-lg text-sm font-semibold text-white">
             {t('demo')}
           </Link>
           <button type="button" className="md:hidden text-paper" aria-label="Menu" onClick={() => setMenuOpen((o) => !o)}>
@@ -54,7 +51,7 @@ export default function Header() {
         </div>
       </nav>
       {menuOpen && (
-        <div className="md:hidden border-t border-line" style={{ background: 'rgba(10,14,20,0.97)' }}>
+        <div className="md:hidden border-t border-line">
           <div className="container mx-auto px-6 py-3 flex flex-col text-sm font-medium text-dim">
             {[...LINKS, { key: 'demo', href: '/contact' }].map((l) => (
               <Link key={l.key} href={l.href} className="py-3 border-b border-line last:border-0" onClick={() => setMenuOpen(false)}>

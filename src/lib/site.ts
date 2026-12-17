@@ -7,3 +7,6 @@ export const CONTACT_ENDPOINT =
 export const LOGO_ICON: string | null = '/logo-icon.png';
 // Imagen que aparece al compartir los enlaces en redes (1200x630).
 export const OG_IMAGE = '/og-image.png';
+// Captura real de la app para la ventana del hero (ej. '/app-dashboard.png', colócala en /public).
+// Si es null se muestra una ventana de macOS estilizada, sin datos.
+export const APP_SCREENSHOT: string | null = null;

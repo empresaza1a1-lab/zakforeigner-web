@@ -36,11 +36,11 @@ export default function Stats() {
   const time = useCount(90, seen, 1200);
   const resp = useCount(2, seen, 900);
   const aes = useCount(256, seen, 1600);
-  const item = 'font-mono text-2xl text-paper font-semibold';
+  const item = 'font-display text-2xl text-paper font-extrabold tracking-tight';
   const lbl = 'text-xs text-faint mt-1';
 
   return (
-    <div ref={ref} className="grid grid-cols-4 gap-6 border-t border-line pt-6 max-w-lg">
+    <div ref={ref} className="grid grid-cols-4 gap-4 sm:gap-6 border-t border-line pt-6 max-w-lg">
       <div><div className={item}>{time}%</div><div className={lbl}>{t('statTime')}</div></div>
       <div><div className={item}>&lt;{resp}s</div><div className={lbl}>{t('statResponse')}</div></div>
       <div><div className={item}>24/7</div><div className={lbl}>{t('statUptime')}</div></div>

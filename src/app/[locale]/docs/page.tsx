@@ -32,7 +32,7 @@ export default async function DocsPage({ params }: Props) {
   const t = await getTranslations('Docs');
   return (
     <>
-      <section className="relative pt-40 pb-14 overflow-hidden">
+      <section className="relative pt-40 pb-14 overflow-x-clip">
         <div className="absolute inset-0 container-stripe opacity-40" />
         <div className="absolute top-0 left-1/3 w-[500px] h-[300px] bg-amber/10 rounded-full blur-[130px]" />
         <div className="container mx-auto px-6 relative z-10 max-w-2xl">

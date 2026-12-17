@@ -24,7 +24,7 @@ export default async function SupportPage({ params }: Props) {
   const t = await getTranslations('Support');
   return (
     <>
-      <section className="relative pt-40 pb-16 overflow-hidden">
+      <section className="relative pt-40 pb-16 overflow-x-clip">
         <div className="absolute inset-0 container-stripe opacity-40" />
         <div className="absolute top-1/3 -right-40 w-[500px] h-[500px] bg-ledger/10 rounded-full blur-[120px]" />
         <div className="container mx-auto px-6 relative z-10 max-w-2xl">
