@@ -3,7 +3,7 @@
 import { FormEvent, useState } from 'react';
 import { useTranslations } from 'next-intl';
 import { Mail, MessageCircle, MessageSquare, Phone, Send } from 'lucide-react';
-import { CONTACT_ENDPOINT } from '@/lib/site';
+import { CONTACT_ENDPOINT, WEB3FORMS_KEY } from '@/lib/site';
 
 type Status = 'idle' | 'sending' | 'sent' | 'error';
 
@@ -15,15 +15,21 @@ export default function ContactForm() {
     e.preventDefault();
     const form = e.currentTarget;
     setStatus('sending');
-    const data = Object.fromEntries(new FormData(form).entries());
+    const fields = Object.fromEntries(new FormData(form).entries());
     try {
       const res = await fetch(CONTACT_ENDPOINT, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(data),
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({
+          ...fields,
+          access_key: WEB3FORMS_KEY,
+          subject: `Nueva solicitud de demostración — ${String(fields.name || '')}`,
+          from_name: 'ZakForeigner Web',
+          replyto: fields.email,
+        }),
       });
       const json = await res.json().catch(() => ({}));
-      if (!res.ok || !json.ok) throw new Error(json.error || 'send_failed');
+      if (!res.ok || !json.success) throw new Error(json.message || 'send_failed');
       setStatus('sent');
       form.reset();
     } catch {
@@ -41,6 +47,7 @@ export default function ContactForm() {
 
   return (
     <form onSubmit={onSubmit} className="space-y-6">
+      <input type="checkbox" name="botcheck" className="hidden" tabIndex={-1} autoComplete="off" />
       <div className="grid md:grid-cols-2 gap-6">
         <div><label className={label}>{t('name')}</label><input type="text" name="name" required className="paper-input" placeholder={t('namePh')} /></div>
         <div><label className={label}>{t('company')}</label><input type="text" name="company" className="paper-input" placeholder={t('companyPh')} /></div>
